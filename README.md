@@ -1,3 +1,5 @@
+<p align="center"><a href="https://agent.szemat.pro"><img src="assets/header.jpg" width="100%" alt="Voice demo of the AI Agent Eval Harness: one compliant answer rendered in three voices. Waveforms of the three audio files: English (Matilda, 55.7 seconds, 884 characters), Spanish (Sarah, 61.2 seconds, 959 characters) and Brazilian Portuguese (Bella, 63.8 seconds, 958 characters)."></a></p>
+
 # Voice extension demo · Cite-or-refuse healthtech AI agent (trilingual EN / ES / PT-BR)
 
 **Demonstration only · synthetic data · not a medical device · not medical advice**
